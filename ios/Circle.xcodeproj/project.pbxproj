@@ -1,0 +1,257 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000001A /* CircleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* CircleApp.swift */; };
+		00000000000000000000001B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* ContentView.swift */; };
+		00000000000000000000001C /* PhoneCircleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* PhoneCircleModel.swift */; };
+		00000000000000000000001D /* CircleProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* CircleProtocol.swift */; };
+		00000000000000000000001E /* CircleRadio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* CircleRadio.swift */; };
+		00000000000000000000001F /* CircleReasoner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* CircleReasoner.swift */; };
+		000000000000000000000020 /* CircleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* CircleStore.swift */; };
+		000000000000000000000021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* Assets.xcassets */; };
+		000000000000000000000023 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* CoreBluetooth.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000010 /* Circle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Circle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000011 /* CircleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleApp.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* PhoneCircleModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCircleModel.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000014 /* CircleProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CircleProtocol.swift; path = ../apple/shared/CircleProtocol.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000015 /* CircleRadio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CircleRadio.swift; path = ../apple/shared/CircleRadio.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000016 /* CircleReasoner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CircleReasoner.swift; path = ../apple/shared/CircleReasoner.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000017 /* CircleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CircleStore.swift; path = ../apple/shared/CircleStore.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000022 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000023 /* CoreBluetooth.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00000000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000D /* Circle */,
+				00000000000000000000000E /* Shared */,
+				00000000000000000000000F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00000000000000000000000D /* Circle */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* CircleApp.swift */,
+				000000000000000000000012 /* ContentView.swift */,
+				000000000000000000000013 /* PhoneCircleModel.swift */,
+				000000000000000000000019 /* Info.plist */,
+				000000000000000000000018 /* Assets.xcassets */,
+			);
+			path = Circle;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000014 /* CircleProtocol.swift */,
+				000000000000000000000015 /* CircleRadio.swift */,
+				000000000000000000000016 /* CircleReasoner.swift */,
+				000000000000000000000017 /* CircleStore.swift */,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* Circle.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000002 /* Circle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000007 /* Build configuration list for PBXNativeTarget "Circle" */;
+			buildPhases = (
+				000000000000000000000003 /* Sources */,
+				000000000000000000000005 /* Frameworks */,
+				000000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Circle;
+			productName = Circle;
+			productReference = 000000000000000000000010 /* Circle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 000000000000000000000006 /* Build configuration list for PBXProject "Circle" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00000000000000000000000C;
+			productRefGroup = 00000000000000000000000F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000002 /* Circle */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000021 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001A /* CircleApp.swift in Sources */,
+				00000000000000000000001B /* ContentView.swift in Sources */,
+				00000000000000000000001C /* PhoneCircleModel.swift in Sources */,
+				00000000000000000000001D /* CircleProtocol.swift in Sources */,
+				00000000000000000000001E /* CircleRadio.swift in Sources */,
+				00000000000000000000001F /* CircleReasoner.swift in Sources */,
+				000000000000000000000020 /* CircleStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Circle/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.iphone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Circle/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.iphone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000006 /* Build configuration list for PBXProject "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000008 /* Debug */,
+				000000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000007 /* Build configuration list for PBXNativeTarget "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000A /* Debug */,
+				00000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

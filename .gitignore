@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.build/
+DerivedData/
+macos/build/
+ios/build/
+*.gguf
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+models/
+*.app
