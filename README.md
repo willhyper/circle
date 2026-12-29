@@ -1,6 +1,6 @@
 # Circle
 
-Circle is Bluetooth messaging for one MacBook, one iPhone, and two Pimoroni Tufty 2350 badges. Nearby instances discover each other and exchange short messages. Each instance remembers what it received. Silence, a disconnect, and being ignored are normal.
+Circle is Bluetooth messaging for one MacBook, one iPhone, and two Pimoroni Tufty 2350 badges. Nearby instances discover each other and exchange short messages. Each instance remembers received messages rather than temporary groups. Silence, a disconnect, and being ignored are normal.
 
 The first slice speaks one GATT protocol. Discovery uses a service UUID. Messages fragment to 20 bytes. Peer ids live inside the message. The protocol version is 1. The body is plaintext. A nearby device that can connect can read it. This build does not hide messages.
 
@@ -66,3 +66,4 @@ These checks need the MacBook, the iPhone, and both badges:
 - Exchange one fragmented message, store it, and survive disconnect.
 - Confirm a backgrounded iPhone, a force-quit iPhone, and a badge on battery.
 - Confirm the canned badge reply and the Mac stub reply.
+
